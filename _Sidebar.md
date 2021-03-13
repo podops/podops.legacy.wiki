@@ -1,4 +1,4 @@
 ## Overview
 
-[Installation](/podops.dev/docs/installation.md)
+[Installation](/podops/podops/wiki/installation.md)
 Registration
