@@ -1,5 +1,5 @@
 Overview
 
-Installation. 
+Installation
 
-Registration. 
+Registration
