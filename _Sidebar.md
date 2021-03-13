@@ -1,15 +1,16 @@
 ## Overview
 
-[Installation](/podops/podops/wiki/installation)\
-[Registration](/podops/podops/wiki/registration)
+[Contributing](/podops/podops/wiki/contributing)\
+[Development Setup](/podops/podops/wiki/development)
 
 ## Examples
 
-TBD
+[Command Line Example](podops/podops/tree/main/examples/minimal)\
+[Code Example](podops/podops/tree/main/examples/simple)\
 
 ## Reference
 
-[REST](/podops/podops/wiki/api)\
+[Rest API](/podops/podops/wiki/api)\
 [GraphQL](/podops/podops/wiki/graphql)\
-[GO Client Library](/podops/podops/wiki/client)
-[Command Line Interface](/podops/podops/wiki/cli)
+[Client Library](/podops/podops/wiki/client)\
+[Command Line](/podops/podops/wiki/cli)
