@@ -1,4 +1,4 @@
 Overview
 
-Installation 
-Registration 
+Installation. 
+Registration. 
