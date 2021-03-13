@@ -1,1 +1,4 @@
-sidebar
+Overview
+
+Installation
+Registration
