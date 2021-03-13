@@ -5,8 +5,8 @@
 
 ## Examples
 
-[Command Line Example](podops/podops/tree/main/examples/minimal)\
-[Code Example](podops/podops/tree/main/examples/simple)\
+[Command Line Example](https://github.com/podops/podops/tree/main/examples/minimal)\
+[Code Example](https://github.com/podops/podops/tree/main/examples/simple)
 
 ## Reference
 
